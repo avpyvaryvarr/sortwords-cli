@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "sortwords output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["source", "count", "reverse", "words"],
+  "properties": {
+    "source": {"type": "string"},
+    "count": {"type": "integer", "minimum": 0},
+    "reverse": {"type": "boolean"},
+    "words": {
+      "type": "array",
+      "items": {"type": "string"}
+    }
+  }
+}
